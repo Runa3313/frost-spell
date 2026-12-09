@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers (static assets). Build first: `npm run build` → ./dist
+  "name": "frost-spell",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
